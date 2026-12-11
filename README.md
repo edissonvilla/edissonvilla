@@ -5,9 +5,9 @@
 I design and build accessible, responsive interfaces. My background in industrial design shapes how I approach the web: user needs first, then form, then code.
 
 ### What I work with
-**Design:** Figma · UX research · Prototyping
-**Front-end:** HTML · CSS · JavaScript 
-**Focus:** Semantic HTML · Accessibility · Responsive design
+- **Design:** Figma · UX research · Prototyping
+- **Front-end:** HTML · CSS · JavaScript 
+- **Focus:** Semantic HTML · Accessibility · Responsive design
 
 ### 🚀 Featured project
 **[Bruma Coffee](https://edissonvilla.github.io/bruma-coffee/)** — Responsive landing page for a coffee shop, built with HTML and CSS using a mobile-first approach.
