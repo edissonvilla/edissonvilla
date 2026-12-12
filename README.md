@@ -1,6 +1,6 @@
 # Hi, I'm Edisson 
 
-**Industrial Designer turned UX Engineer** based in Medellín, Colombia 🇨🇴
+**Industrial Designer turned UX Engineer** based in Medellín, Colombia 
 
 I design and build accessible, responsive interfaces. My background in industrial design shapes how I approach the web: user needs first, then form, then code.
 
@@ -12,7 +12,7 @@ I design and build accessible, responsive interfaces. My background in industria
 ### Featured project
 **[Bruma Coffee](https://edissonvilla.github.io/bruma-coffee/)** — Responsive landing page for a coffee shop, built with HTML and CSS using a mobile-first approach.
 
-### 🔨 Currently building
+###  Currently building
 - Two new landing pages focused on scroll-driven animations and parallax (Dec 2026)
 <!-- Comentario en HTML (y en Markdown/README) 
 ###  Contact
